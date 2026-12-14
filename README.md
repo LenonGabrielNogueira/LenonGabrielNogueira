@@ -1,106 +1,108 @@
-# Hi, I'm Lenon Nogueira 👋
+# LENON NOGUEIRA
 
-### Full Stack Developer | Software Engineering | Technology Enthusiast
+### Full Stack Developer | Software Engineering
 
-\<p align="left">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=8B5CF6&center=false&vCenter=true&width=600&lines=Building+modern+web+applications;Developing+scalable+software+solutions;Turning+ideas+into+technology](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=20\&duration=3000\&pause=1000\&color=8B5CF6\&center=false\&vCenter=true\&width=600\&lines=Building+modern+web+applications;Developing+scalable+software+solutions;Turning+ideas+into+technology)" alt="Typing SVG" />
-\</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=8B5CF6&width=600&lines=Building+modern+web+applications;Developing+scalable+software;Turning+ideas+into+technology)](https://git.io/typing-svg)
 
 ---
 
-## About Me
+## ABOUT ME
 
-I'm a software developer focused on building modern applications, full-stack systems, and practical digital solutions.
+I'm a software developer focused on building modern web applications and full-stack solutions.
 
-I enjoy transforming ideas into functional products, exploring software architecture, and continuously improving my development skills.
-
-- Building full-stack web applications.
-- Interested in software architecture and system design.
-- Working with modern JavaScript ecosystems.
-- Exploring backend development and database architecture.
-- Constantly learning and improving through real-world projects.
-
----
-
-## Tech Stack
-
-### Languages
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=js,ts,python,php](https://skillicons.dev/icons?i=js,ts,python,php)" /> \</p>
-
-### Frontend
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" /> \</p>
-
-### Backend & Database
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mysql](https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mysql)" /> \</p>
-
-### Tools & Workflow
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,linux](https://skillicons.dev/icons?i=git,github,vscode,docker,linux)" /> \</p>
-
----
-
-## Featured Projects
-
-### PrismaOfertas
-
-**Affiliate E-commerce & Deals Curation Platform**
-
-A platform focused on product discovery, offer curation, and affiliate marketing, connecting users with products from online marketplaces.
-
-- Modern web application.
-- Product management and categorization.
-- Affiliate link integration.
-- Database-driven architecture.
-
-### Administrative Dashboard
-
-**Organizational Management & Data Visualization**
-
-An administrative management system focused on organizational data, metrics, indicators, and interactive dashboards.
-
-- Data visualization and analytics.
-- KPI monitoring.
-- Organizational management.
-- Modern administrative interface.
-
----
-
-## GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=LenonGabrielNogueira&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=LenonGabrielNogueira\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=LenonGabrielNogueira&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=LenonGabrielNogueira\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=LenonGabrielNogueira&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=LenonGabrielNogueira\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## Current Focus
+I enjoy developing systems, designing database architectures, solving technical challenges, and transforming ideas into functional products.
 
 - Full Stack Development
 - Software Architecture
 - Backend Engineering
 - Database Design
-- Scalable Web Applications
-- Continuous Learning
+- Modern Web Technologies
 
 ---
 
-## Connect With Me
+## TECHNOLOGIES
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/LenonGabrielNogueira](https://github.com/LenonGabrielNogueira)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Backend & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=6D28D9&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=6D28D9\&height=100\&section=footer)" />
-\</p>
+## FEATURED PROJECTS
 
-\<p align="center">
-&#x20; \<i>Building, learning and evolving through code.\</i>
-\</p>
+### PrismaOfertas
+
+**Affiliate E-commerce & Deals Curation Platform**
+
+A modern platform for product discovery, curated offers, and affiliate marketing.
+
+- Product management and categorization.
+- Affiliate link integration.
+- Database-driven architecture.
+- Modern and responsive interface.
+
+### Administrative Dashboard
+
+**Organizational Management System**
+
+An administrative platform focused on data management, organizational indicators, and interactive dashboards.
+
+- KPI monitoring and analytics.
+- Data visualization.
+- Organizational management.
+- Modern dashboard interface.
+
+---
+
+## GITHUB STATISTICS
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LenonGabrielNogueira&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LenonGabrielNogueira&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## CURRENT FOCUS
+
+- Advanced Full Stack Development
+- Software Architecture
+- Backend Engineering
+- Database Optimization
+- Scalable Applications
+
+---
+
+## CONNECT
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LenonGabrielNogueira)
+
+---
+
+[![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:2563EB&height=120&section=footer)](https://github.com/LenonGabrielNogueira)
+
+**Building. Learning. Evolving.**
